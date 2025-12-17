@@ -1,0 +1,312 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f5f5f0;
+  color: #1a1a1a;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 24px;
+}
+
+h1, h2, h3 {
+  font-weight: 300;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 48px;
+  font-size: 28px;
+}
+
+h1 a {
+  color: #1a1a1a;
+  text-decoration: none;
+}
+
+.search {
+  width: 100%;
+  padding: 16px;
+  margin-bottom: 40px;
+  border: 1px solid #e0e0e0;
+  background: #fff;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.search:focus {
+  outline: none;
+  border-color: #1a1a1a;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 1024px) {
+  .grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 480px) {
+  .grid { grid-template-columns: 1fr; }
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  text-decoration: none;
+  color: #1a1a1a;
+  transition: border-color 0.2s;
+}
+
+.card:hover {
+  border-color: #1a1a1a;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card h3, .card p {
+  padding: 0 16px;
+}
+
+.card h3 {
+  margin: 16px 0 8px;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.card p {
+  font-size: 12px;
+  color: #666;
+  padding-bottom: 16px;
+}
+
+.stars {
+  color: #1a1a1a;
+  font-size: 14px;
+  padding: 0 16px;
+  letter-spacing: 1px;
+}
+
+.detail {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.detail button {
+  background: #1a1a1a;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  cursor: pointer;
+  margin-bottom: 32px;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.detail button:hover {
+  background: #333;
+}
+
+.detail img {
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+.detail h2 {
+  margin-bottom: 16px;
+  font-size: 22px;
+}
+
+.detail > p {
+  color: #444;
+  margin-bottom: 32px;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.detail h3 {
+  margin: 40px 0 20px;
+  padding-top: 32px;
+  border-top: 1px solid #e0e0e0;
+  font-size: 16px;
+}
+
+.review {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.review .stars {
+  padding: 0;
+  margin-bottom: 12px;
+}
+
+.review p {
+  line-height: 1.6;
+  color: #333;
+  font-size: 14px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+form .stars {
+  padding: 0;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+form textarea {
+  padding: 16px;
+  border: 1px solid #e0e0e0;
+  font-family: inherit;
+  font-size: 14px;
+  min-height: 100px;
+  resize: vertical;
+  background: #fff;
+}
+
+form textarea:focus {
+  outline: none;
+  border-color: #1a1a1a;
+}
+
+form button {
+  background: #1a1a1a;
+  color: #fff;
+  border: none;
+  padding: 14px;
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #333;
+}
+
+.error-container {
+  text-align: center;
+  padding: 60px 24px;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+}
+
+.error-icon {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.error-text {
+  font-size: 14px;
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+.error-retry {
+  background: #1a1a1a;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.error-retry:hover {
+  background: #333;
+}
+
+.error-retry i {
+  margin-right: 8px;
+}
+
+.loading {
+  text-align: center;
+  padding: 60px 24px;
+  font-size: 14px;
+}
+
+.textarea-container {
+  position: relative;
+}
+
+.textarea-container textarea {
+  width: 100%;
+  padding: 16px;
+  padding-bottom: 32px;
+  border: 1px solid #e0e0e0;
+  font-family: inherit;
+  font-size: 14px;
+  min-height: 120px;
+  resize: vertical;
+  background: #fff;
+}
+
+.textarea-container textarea:focus {
+  outline: none;
+  border-color: #1a1a1a;
+}
+
+.char-count {
+  position: absolute;
+  bottom: 10px;
+  right: 14px;
+  font-size: 11px;
+  color: #999;
+}
+
+.char-count.warning {
+  color: #c00;
+}
+
+.form-error {
+  color: #c00;
+  font-size: 13px;
+}
+
+.review-text {
+  line-height: 1.6;
+  color: #333;
+  word-wrap: break-word;
+}
+
+.expand-btn {
+  background: none;
+  border: none;
+  color: #1a1a1a;
+  cursor: pointer;
+  font-size: 12px;
+  padding: 12px 0 0;
+  font-family: inherit;
+  text-decoration: underline;
+}
+
+.expand-btn:hover {
+  color: #666;
+}
